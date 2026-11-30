@@ -13,6 +13,7 @@
 <meta property="og:url" content="https://matsheledata.co.za/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/demo.css">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@600;700&family=Cinzel:wght@500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -150,6 +151,11 @@ details summary{cursor:pointer;font-weight:600;color:var(--gold)}
   .facts{gap:18px}
   .brand small{display:none}
 }
+.grid.sec{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1100px){.grid.sec{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.grid.sec{grid-template-columns:1fr}}
+.secnote{margin-top:28px;color:var(--muted);font-size:15.5px;max-width:900px}
+.secnote b{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -163,8 +169,7 @@ details summary{cursor:pointer;font-weight:600;color:var(--gold)}
         <a href="khumostax.html">KhumoStax</a>
         <a href="#pricing">Pricing</a>
         <a href="#about">About</a>
-        <a href="#values">Values</a>
-        <a class="btn primary" href="#contact">Talk to us</a>
+        <a class="btn primary" href="#demo">Book a demo</a>
       </div>
     </nav>
   </div>
@@ -220,16 +225,37 @@ details summary{cursor:pointer;font-weight:600;color:var(--gold)}
       <p class="eyebrow">Our product</p>
       <h2>You built something real. KhumoStax helps you make it last.</h2>
       <p>Most South African small businesses that close had customers. What they lacked was sight of the money: who owes what, what is due, and whether there will be enough on the 25th. KhumoStax gives owners that sight, and the habits that keep a business standing.</p>
-      <div class="plans"><span>Invoicing and quotes</span><span>Payment follow-up</span><span>Bank statement import</span><span>Bills to pay</span><span>Payroll and leave</span><span>Documents and renewals</span><span>Cash flow outlook</span><span>Provisional tax</span></div>
+      <div class="plans"><span>Invoicing and quotes</span><span>Tender (RFQ) quotations</span><span>Payment follow-up</span><span>Bank statement import</span><span>Bills to pay</span><span>Payroll and leave</span><span>Documents and renewals</span><span>Cash flow outlook</span><span>Provisional tax</span></div>
       <a class="btn green" href="khumostax.html">See it in action</a> <a class="btn" style="color:#fff;border:1.5px solid rgba(255,255,255,.3)" href="#pricing">Plans and prices</a>
     </div>
     <div class="habits">
       <div class="habit"><b>See</b><p>A Monday briefing tells you what needs attention this week, before it becomes a crisis.</p></div>
       <div class="habit"><b>Collect</b><p>Reminders, promises to pay and follow-ups turn work done into money in the bank.</p></div>
       <div class="habit"><b>Prepare</b><p>A cash outlook built on how each client really pays shows the dry month before it arrives.</p></div>
-      <div class="habit"><b>Stay ready</b><p>Reminders before your CSD, tax compliance, B-BBEE or COIDA documents lapse, so no tender is lost to paperwork.</p></div>
+      <div class="habit"><b>Win tenders</b><p>RFQ quotations with your CSD number, B-BBEE status and a cost breakdown, plus reminders before CSD, tax or B-BBEE documents lapse.</p></div>
       <div class="habit"><b>Start free</b><p>Plans from R0, with Solo at R99 a month for freelancers and sole proprietors.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="security" class="mist">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Security and privacy</p>
+      <h2>KhumoStax is built with the security habits of a bank</h2>
+      <p>We spent a decade protecting data in South African banks. Those habits are built into KhumoStax, and they are on for every company, on every plan.</p>
+    </div>
+    <div class="grid sec">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><h3>Kept in South Africa, encrypted</h3><p>Your records are stored in Amazon Web Services&rsquo; Cape Town region, encrypted on disk and on every connection.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="13" y="4" width="8" height="16" rx="1.5"/></svg></div><h3>Walled off from other companies</h3><p>Two separate locks keep each company apart: the app checks every request, and the database itself refuses to show another company&rsquo;s rows.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2M10 9l1.5 1.5L14 8"/></svg></div><h3>Two-step sign-in</h3><p>A code from an authenticator app after the password, so a stolen password isn&rsquo;t enough. Owners can make it compulsory for admins.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.8 3.6-6 7-6s6.2 2.2 7 6"/></svg></div><h3>Only what each person needs</h3><p>Staff see only their own payslips, leave and claims, and everyone is signed out after a period of inactivity the owner sets.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h9"/></svg></div><h3>Changes need a second person</h3><p>Payroll, purchase orders and changes to bank lines already in the books need approval. Every sign-in and change is in the audit trail.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Watched around the clock</h3><p>AWS threat detection watches our systems day and night, every change to them is recorded in a log that can&rsquo;t be altered, and we&rsquo;re alerted straight away.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Attacked before every release</h3><p>Each update faces over a thousand automated attack attempts, such as one company trying to reach another&rsquo;s records. If one gets through, the update doesn&rsquo;t ship.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 109-9 9.75 9.75 0 00-6.74 2.74L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg></div><h3>Backed up every day</h3><p>Daily backups, and the database can be restored to any minute in the last 14 days.</p></div>
+    </div>
+    <p class="secnote"><b>POPIA:</b> our Information Officer is registered with the Information Regulator, and a <a href="dpa.html">Data Processing Agreement</a> comes with every account. Owners can download or delete their company&rsquo;s data at any time. Bank statement files and their passwords are never stored, and card details stay with Paystack: KhumoStax never sees them. Read the <a href="privacy.html">Privacy Notice</a>.</p>
   </div>
 </section>
 
@@ -238,7 +264,7 @@ details summary{cursor:pointer;font-weight:600;color:var(--gold)}
     <div class="head">
       <p class="eyebrow">KhumoStax pricing</p>
       <h2>Simple plans. Start free.</h2>
-      <p>Prices per company, in South African rand. Paid plans start with a 14-day free trial, with no card needed. Cancel any time.</p>
+      <p>Prices per company, in South African rand. <b>Launch offer:</b> start a paid plan by 31 December 2026 and use it free for 2 months, with no card needed. Cancel any time.</p>
     </div>
     <div class="toggle" role="group" aria-label="Billing period">
       <button type="button" aria-pressed="true" data-cycle="m">Monthly</button>
@@ -299,15 +325,31 @@ details summary{cursor:pointer;font-weight:600;color:var(--gold)}
   </div>
 </section>
 
-<section id="contact" class="contact">
-  <div class="wrap">
-    <p class="eyebrow">Get in touch</p>
-    <h2>Let's talk about your data</h2>
-    <p>Whether you need help with a data problem or want early access to KhumoStax, send us a note and we'll reply within one business day.</p>
-    <div class="cta">
-      <a class="btn primary" id="mail" href="mailto:reamogetswe@matsheledata.co.za?subject=Enquiry%20from%20matsheledata.co.za">Email us</a>
-      <a class="btn ghost" href="mailto:reamogetswe@matsheledata.co.za?subject=KhumoStax%20early%20access">KhumoStax early access</a>
+<section id="demo" class="mist">
+  <div class="wrap demo">
+    <div class="intro">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Book a demo or a conversation</h2>
+      <p>See KhumoStax with your own questions, or talk to us about a data problem: governance, data quality, a warehouse or a move to the cloud.</p>
+      <ul><li>We reply within one working day</li><li>About 30 minutes, online or in person in Gauteng</li><li>No sales pressure, and you can bring your accountant</li></ul>
+      <p class="alt">Prefer email? <a href="mailto:reamogetswe@matsheledata.co.za">reamogetswe@matsheledata.co.za</a></p>
     </div>
+    <form id="demo-form" class="dform" data-source="website" novalidate>
+      <div class="g">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Company<input name="company" autocomplete="organization" required></label>
+        <label>Work email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Cellphone <span>(optional)</span><input name="phone" type="tel" autocomplete="tel" placeholder="082 123 4567"></label>
+        <label>Interested in<select name="interest"><option selected>KhumoStax</option><option>Data advisory services</option><option>Both</option></select></label>
+        <label>People in the business<select name="company_size"><option value="">Choose…</option><option>Just me</option><option>2–10</option><option>11–50</option><option>51–200</option><option>200+</option></select></label>
+        <label class="wide">Best time for a call<select name="preferred_time"><option value="">Any time</option><option>Weekday morning</option><option>Weekday afternoon</option><option>Weekday after 17:00</option><option>Saturday morning</option></select></label>
+        <label class="wide">What would you like to see or discuss? <span>(optional)</span><textarea name="message" rows="3" placeholder="For example: payroll for 25 staff, or cleaning up our customer data"></textarea></label>
+      </div>
+      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <label class="consent"><input type="checkbox" name="consent"><span>You may contact me about this request. We use these details only for that, and delete them after 12 months (<a href="privacy.html">Privacy Notice</a>).</span></label>
+      <p class="err" role="alert" hidden></p>
+      <button class="btn primary" type="submit">Book my demo</button>
+    </form>
   </div>
 </section>
 
@@ -349,6 +391,7 @@ document.querySelectorAll('.toggle button').forEach(function(b){b.addEventListen
   document.querySelectorAll('#pricing .m').forEach(function(e){e.hidden=y;});
 });});
 </script>
+<script src="assets/demo.js" defer></script>
 <script src="assets/consent.js" defer></script>
 </body>
 </html>

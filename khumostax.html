@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KhumoStax | Invoicing, bank import and payroll for SA small businesses</title>
-<meta name="description" content="See KhumoStax at work: invoices that follow up for you, quotes clients accept online, bank statement import, payroll on SARS tables and a staff portal. Built in South Africa by Matshele Data Advisory.">
+<meta name="description" content="See KhumoStax at work: invoices that follow up for you, quotes clients accept online, tender (RFQ) quotations, bank statement import, payroll on SARS tables and a staff portal. Built in South Africa by Matshele Data Advisory.">
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <meta property="og:image" content="https://matsheledata.co.za/assets/kx/dashboard.webp">
 <meta property="og:title" content="KhumoStax by Matshele Data Advisory">
@@ -13,6 +13,7 @@
 <meta property="og:url" content="https://matsheledata.co.za/khumostax.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/demo.css">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@600;700&family=Cinzel:wght@500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -184,6 +185,11 @@ details summary{cursor:pointer;font-weight:600;color:var(--gold)}
   .alsogrid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:640px){.alsogrid{grid-template-columns:1fr}.cta-band{padding:32px 24px}.tour-hero{padding-top:64px}.feature{padding:40px 0}}
+.grid.sec{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1100px){.grid.sec{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.grid.sec{grid-template-columns:1fr}}
+.secnote{margin-top:28px;color:var(--muted);font-size:15.5px;max-width:900px}
+.secnote b{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -196,7 +202,7 @@ details summary{cursor:pointer;font-weight:600;color:var(--gold)}
         <a href="khumostax.html">KhumoStax</a>
         <a href="index.html#pricing">Pricing</a>
         <a href="index.html#about">About</a>
-        <a class="btn primary" href="index.html#contact">Talk to us</a>
+        <a class="btn primary" href="#demo">Book a demo</a>
       </div>
     </nav>
   </div>
@@ -208,7 +214,7 @@ details summary{cursor:pointer;font-weight:600;color:var(--gold)}
     <p class="eyebrow">See KhumoStax at work</p>
     <h1>Know where your money stands, every Monday morning.</h1>
     <p class="lead">KhumoStax opens with what needs your attention: who owes you, what is due to SARS and what is waiting for your approval. Then it helps you act on it, from the same screen.</p>
-    <div class="cta"><a class="btn green" href="index.html#pricing">See plans and prices</a> <a class="btn" style="color:#fff;border:1.5px solid rgba(255,255,255,.3)" href="mailto:reamogetswe@matsheledata.co.za?subject=KhumoStax%20early%20access">Join the early-access list</a></div>
+    <div class="cta"><a class="btn green" href="index.html#pricing">See plans and prices</a> <a class="btn" style="color:#fff;border:1.5px solid rgba(255,255,255,.3)" href="#demo">Book a demo</a></div>
     <div class="shot"><div class="bar"><i></i><i></i><i></i></div><a href="assets/kx/dashboard.webp" target="_blank" rel="noopener"><img src="assets/kx/dashboard.webp" alt="KhumoStax dashboard listing overdue invoices, a VAT return due and approvals waiting" width="1600" height="1000"></a></div>
   </div>
 </section>
@@ -223,30 +229,34 @@ details summary{cursor:pointer;font-weight:600;color:var(--gold)}
       <div class="shot"><div class="bar"><i></i><i></i><i></i></div><a href="assets/kx/quote.webp" target="_blank" rel="noopener"><img src="assets/kx/quote.webp" alt="A quote as the client sees it, with Accept quote and Decline buttons" width="1600" height="778" loading="lazy"></a></div>
     </div>
     <div class="feature">
+      <div class="txt"><p class="num">Win tenders</p><h2>RFQ quotations that tick every box</h2><p>Bidding for government or corporate work? Turn on tender quotations and every RFQ response carries what buyers score and check, so a good price isn&rsquo;t lost on a missing detail.</p><ul><li>RFQ reference, CSD number (MAAA&hellip;), B-BBEE status and tax compliance PIN on the quotation</li><li>Scope included and excluded, and costs by materials, labour, management and admin</li><li>VAT shown clearly, firm prices, validity from the closing date and a delivery schedule</li><li>Payment, warranty and price-change terms, and a signature block</li><li>A warning when your CSD, tax or B-BBEE document has expired</li></ul></div>
+      <div class="shot"><div class="bar"><i></i><i></i><i></i></div><a href="assets/kx/tender.webp" target="_blank" rel="noopener"><img src="assets/kx/tender.webp" alt="A tender quotation showing the RFQ reference, CSD supplier number, B-BBEE status, buyer, closing date, validity and total bid price" width="1600" height="1000" loading="lazy"></a></div>
+    </div>
+    <div class="feature flip">
       <div class="txt"><p class="num">Save hours</p><h2>Import your bank statement, approve, done</h2><p>Upload the PDF or CSV statement from FNB, Standard Bank, Absa, Nedbank or Capitec. KhumoStax reads each line, matches client payments to invoices and suggests the expense category.</p><ul><li>Payments matched to the right invoice, including part payments</li><li>A year of statements at once, in date order</li><li>Learns your categories as you approve</li><li>Nothing changes until you review and apply</li><li>Statement files and passwords are not stored</li></ul></div>
       <div class="shot"><div class="bar"><i></i><i></i><i></i></div><a href="assets/kx/bank.webp" target="_blank" rel="noopener"><img src="assets/kx/bank.webp" alt="Bank statement import with each transaction matched to an invoice or expense category" width="1600" height="1000" loading="lazy"></a></div>
     </div>
-    <div class="feature flip">
+    <div class="feature">
       <div class="txt"><p class="num">Start with your history</p><h2>Been trading for years? Bring it all with you</h2><p>Upload the invoices you sent and the supplier invoices you received before KhumoStax, as PDFs. KhumoStax reads each one, you check the table, and your debtors and creditors are right from day one.</p><ul><li>Up to 50 PDF invoices at a time, read for you</li><li>Mark which were paid; the rest are matched on your next statement</li><li>Each record keeps its original PDF</li><li>Nothing is counted twice in the accountant export</li></ul></div>
       <div class="shot"><div class="bar"><i></i><i></i><i></i></div><a href="assets/kx/history.webp" target="_blank" rel="noopener"><img src="assets/kx/history.webp" alt="Past invoices read from PDFs into a table to check before importing" width="1600" height="1000" loading="lazy"></a></div>
     </div>
-    <div class="feature">
+    <div class="feature flip">
       <div class="txt"><p class="num">Pay suppliers on time</p><h2>Bills to pay, from order to payment</h2><p>An approved purchase order becomes a bill, due on the supplier&rsquo;s terms. Attach their invoice when it arrives, and the payment on your bank statement marks it paid and closes the order.</p><ul><li>Bills due and overdue at a glance</li><li>Supplier invoice read and attached in one step</li><li>Input VAT on every order claimed</li><li>Rent, fibre and once-off suppliers without an order too</li></ul></div>
       <div class="shot"><div class="bar"><i></i><i></i><i></i></div><a href="assets/kx/bills.webp" target="_blank" rel="noopener"><img src="assets/kx/bills.webp" alt="Bills to pay with due dates, from a purchase order and from supplier invoices" width="1600" height="1000" loading="lazy"></a></div>
     </div>
-    <div class="feature flip">
+    <div class="feature">
       <div class="txt"><p class="num">Stay compliant</p><h2>Never lose a tender to an expired certificate</h2><p>Keep your CSD registration, tax compliance PIN, B-BBEE affidavit, COIDA letter, CIPC annual return and licences in one place, with reminders before anything lapses.</p><ul><li>Reminders 60, 30 and 7 days before expiry</li><li>Every version of each document kept</li><li>Credit agreements and assets tracked alongside</li><li>Provisional tax dates that follow your financial year end</li></ul></div>
       <div class="shot"><div class="bar"><i></i><i></i><i></i></div><a href="assets/kx/compliance.webp" target="_blank" rel="noopener"><img src="assets/kx/compliance.webp" alt="Documents and renewals with expired, renew-soon and valid statuses" width="1600" height="1000" loading="lazy"></a></div>
     </div>
-    <div class="feature">
+    <div class="feature flip">
       <div class="txt"><p class="num">Controls built in</p><h2>Changes after the fact need a second person</h2><p>Once a bank statement is in your books, nobody can quietly change it. Reopening a line takes a reason and another person&rsquo;s approval, and everything is in the audit trail.</p><ul><li>Statement changes approved by an owner or admin</li><li>Re-uploads offered to replace, never to duplicate</li><li>Staff see only their own records</li><li>Directors see their own loan account, and nobody else&rsquo;s</li></ul></div>
       <div class="shot"><div class="bar"><i></i><i></i><i></i></div><a href="assets/kx/controls.webp" target="_blank" rel="noopener"><img src="assets/kx/controls.webp" alt="A request to reopen a statement line, waiting for approval" width="1600" height="1000" loading="lazy"></a></div>
     </div>
-    <div class="feature flip">
+    <div class="feature">
       <div class="txt"><p class="num">Pay your people</p><h2>Payroll on the current SARS tables</h2><p>Run monthly payroll with PAYE, UIF and SDL worked out for you, then approve it and export the bank payment file.</p><ul><li>SARS 2026/27 tax tables built in</li><li>Approval step before anyone is paid</li><li>Payslips published to each employee</li><li>EMP201 totals ready for SARS</li></ul></div>
       <div class="shot"><div class="bar"><i></i><i></i><i></i></div><a href="assets/kx/payroll.webp" target="_blank" rel="noopener"><img src="assets/kx/payroll.webp" alt="Payroll runs with gross pay, PAYE and net pay per month" width="1600" height="1000" loading="lazy"></a></div>
     </div>
-    <div class="feature">
+    <div class="feature flip">
       <div class="txt"><p class="num">Give staff their own login</p><h2>A portal for every employee</h2><p>Staff see their own payslips, leave balances and claims, and apply for leave from their phone. Nobody sees anyone else&rsquo;s records.</p><ul><li>Pay amounts hidden until the employee taps Show amounts</li><li>Leave requests and approvals</li><li>Expense claims and trip logs</li></ul></div>
       <div class="shot"><div class="bar"><i></i><i></i><i></i></div><a href="assets/kx/portal.webp" target="_blank" rel="noopener"><img src="assets/kx/portal.webp" alt="Employee portal with payslips and leave balance" width="1600" height="1000" loading="lazy"></a></div>
     </div>
@@ -259,12 +269,60 @@ details summary{cursor:pointer;font-weight:600;color:var(--gold)}
     <div class="alsogrid"><div class="also"><b>Customers</b><span>Contacts, statements and payment history</span></div><div class="also"><b>Expenses and receipts</b><span>Snap a receipt; KhumoStax reads it</span></div><div class="also"><b>Claims and trips</b><span>Staff claims and a SARS travel logbook</span></div><div class="also"><b>Leave</b><span>Balances, approvals and a team calendar</span></div><div class="also"><b>Purchase orders</b><span>Approvals, supplier certificates and bills to pay</span></div><div class="also"><b>Credit commitments</b><span>Loans, overdrafts and leases in one list, with payoff dates</span></div><div class="also"><b>Asset register</b><span>What you own, its wear and tear and insurance dates</span></div><div class="also"><b>Director&rsquo;s loan</b><span>Money directors put in and took out, private to each director</span></div><div class="also"><b>Your financial year</b><span>Reports and tax dates follow your own year end</span></div><div class="also"><b>Bulk claims</b><span>Import staff claims from a spreadsheet</span></div><div class="also"><b>Accountant export</b><span>Journals your accountant can load, checked before they go</span></div><div class="also"><b>POPIA built in</b><span>Export or remove a person&rsquo;s data when they ask</span></div><div class="also"><b>Cash outlook</b><span>The next 90 days, based on how each client really pays</span></div><div class="also"><b>Monday briefing</b><span>What needs attention this week, by email</span></div><div class="also"><b>Provisional tax</b><span>An estimate for the self-employed on Solo</span></div></div>
   </div>
 </section>
+<section id="security">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Security and privacy</p>
+      <h2>KhumoStax is built with the security habits of a bank</h2>
+      <p>We spent a decade protecting data in South African banks. Those habits are built into KhumoStax, and they are on for every company, on every plan.</p>
+    </div>
+    <div class="grid sec">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><h3>Kept in South Africa, encrypted</h3><p>Your records are stored in Amazon Web Services&rsquo; Cape Town region, encrypted on disk and on every connection.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="13" y="4" width="8" height="16" rx="1.5"/></svg></div><h3>Walled off from other companies</h3><p>Two separate locks keep each company apart: the app checks every request, and the database itself refuses to show another company&rsquo;s rows.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2M10 9l1.5 1.5L14 8"/></svg></div><h3>Two-step sign-in</h3><p>A code from an authenticator app after the password, so a stolen password isn&rsquo;t enough. Owners can make it compulsory for admins.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.8 3.6-6 7-6s6.2 2.2 7 6"/></svg></div><h3>Only what each person needs</h3><p>Staff see only their own payslips, leave and claims, and everyone is signed out after a period of inactivity the owner sets.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h9"/></svg></div><h3>Changes need a second person</h3><p>Payroll, purchase orders and changes to bank lines already in the books need approval. Every sign-in and change is in the audit trail.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Watched around the clock</h3><p>AWS threat detection watches our systems day and night, every change to them is recorded in a log that can&rsquo;t be altered, and we&rsquo;re alerted straight away.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Attacked before every release</h3><p>Each update faces over a thousand automated attack attempts, such as one company trying to reach another&rsquo;s records. If one gets through, the update doesn&rsquo;t ship.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 109-9 9.75 9.75 0 00-6.74 2.74L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg></div><h3>Backed up every day</h3><p>Daily backups, and the database can be restored to any minute in the last 14 days.</p></div>
+    </div>
+    <p class="secnote"><b>POPIA:</b> our Information Officer is registered with the Information Regulator, and a <a href="dpa.html">Data Processing Agreement</a> comes with every account. Owners can download or delete their company&rsquo;s data at any time. Bank statement files and their passwords are never stored, and card details stay with Paystack: KhumoStax never sees them. Read the <a href="privacy.html">Privacy Notice</a>.</p>
+  </div>
+</section>
+
 <section>
   <div class="wrap">
     <div class="cta-band">
-      <div><h2>Start free. Upgrade when it pays for itself.</h2><p>Plans from R0, Solo at R99 a month, and a 14-day free trial on paid plans with no card needed.</p></div>
-      <div class="cta"><a class="btn green" href="index.html#pricing">See plans and prices</a> <a class="btn" style="color:#fff;border:1.5px solid rgba(255,255,255,.3)" href="index.html#contact">Talk to us</a></div>
+      <div><h2>Start free. Upgrade when it pays for itself.</h2><p>Plans from R0, Solo at R99 a month, and, as a launch offer, 2 months free on paid plans started by 31 December 2026, with no card needed.</p></div>
+      <div class="cta"><a class="btn green" href="index.html#pricing">See plans and prices</a> <a class="btn" style="color:#fff;border:1.5px solid rgba(255,255,255,.3)" href="#demo">Book a demo</a></div>
     </div>
+  </div>
+</section>
+<section id="demo" class="mist">
+  <div class="wrap demo">
+    <div class="intro">
+      <p class="eyebrow">Book a demo</p>
+      <h2>See KhumoStax with your own questions</h2>
+      <p>A 30-minute walk-through of the parts that matter to your business, from invoicing to payroll and claims, and answers about moving over.</p>
+      <ul><li>We reply within one working day</li><li>About 30 minutes, online or in person in Gauteng</li><li>No sales pressure, and you can bring your accountant</li></ul>
+      <p class="alt">Prefer email? <a href="mailto:reamogetswe@matsheledata.co.za">reamogetswe@matsheledata.co.za</a></p>
+    </div>
+    <form id="demo-form" class="dform" data-source="khumostax-page" novalidate>
+      <div class="g">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Company<input name="company" autocomplete="organization" required></label>
+        <label>Work email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Cellphone <span>(optional)</span><input name="phone" type="tel" autocomplete="tel" placeholder="082 123 4567"></label>
+        <label>Interested in<select name="interest"><option selected>KhumoStax</option><option>Data advisory services</option><option>Both</option></select></label>
+        <label>People in the business<select name="company_size"><option value="">Choose…</option><option>Just me</option><option>2–10</option><option>11–50</option><option>51–200</option><option>200+</option></select></label>
+        <label class="wide">Best time for a call<select name="preferred_time"><option value="">Any time</option><option>Weekday morning</option><option>Weekday afternoon</option><option>Weekday after 17:00</option><option>Saturday morning</option></select></label>
+        <label class="wide">What would you like to see or discuss? <span>(optional)</span><textarea name="message" rows="3" placeholder="For example: payroll for 25 staff, or cleaning up our customer data"></textarea></label>
+      </div>
+      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <label class="consent"><input type="checkbox" name="consent"><span>You may contact me about this request. We use these details only for that, and delete them after 12 months (<a href="privacy.html">Privacy Notice</a>).</span></label>
+      <p class="err" role="alert" hidden></p>
+      <button class="btn primary" type="submit">Book my demo</button>
+    </form>
   </div>
 </section>
 </main>
@@ -296,6 +354,7 @@ details summary{cursor:pointer;font-weight:600;color:var(--gold)}
   </div>
 </footer>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script src="assets/demo.js" defer></script>
 <script src="assets/consent.js" defer></script>
 </body>
 </html>
